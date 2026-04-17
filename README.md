@@ -3,7 +3,7 @@
 PSSO Utility is a native macOS app for inspecting and monitoring Platform Single Sign-On (PSSO) status. It queries the system `app-sso` tool and presents key metrics, IdP details, and raw JSON output in a clean interface. A menu-bar item is available for quick troubleshooting. 
 
 ## System Requirements
-- macOS 14.0+
+- macOS 26+
 - Apple Platform SSO configuration
 
 ## Installation
